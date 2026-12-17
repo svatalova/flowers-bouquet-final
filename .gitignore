@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Данные соревнования не коммитим, они выдаются организаторами
+bouquet30_kaggle_participants/
+data_kaggle/
+*.zip
+
+# Исключение, минимальный тестовый набор для автозапуска ноутбука
+!data/bouquet30_kaggle_participants.zip
+
+# Веса весят 2.04 ГБ, они лежат на Google Drive, ссылка в notebook/WEIGHTS.md
+weights/
+*.pt
+
+# IDE
+.vscode/
+.clinerules/
